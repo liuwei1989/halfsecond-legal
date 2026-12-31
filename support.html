@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持 · 半秒 HalfSecond</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1c1c1e; --muted:#6b6b70; --bg:#ffffff; --card:#f5f5f7; --line:#e5e5ea; --accent:#c9662a; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#f2f2f7; --muted:#9a9aa0; --bg:#0d0d0f; --card:#1b1b1e; --line:#2c2c30; --accent:#f08a4b; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 22px 64px; }
+  h1 { font-size:28px; margin:0 0 6px; letter-spacing:.5px; }
+  .meta { color:var(--muted); font-size:13px; margin-bottom:28px; }
+  h2 { font-size:18px; margin:30px 0 8px; }
+  p { margin:8px 0; }
+  ul { margin:8px 0; padding-left:22px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin:18px 0; }
+  a { color:var(--accent); text-decoration:none; }
+  footer { margin-top:40px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>半秒 · 支持</h1>
+  <div class="meta">锁屏上的今天　·　支持 iOS 17 及以上</div>
+
+  <div class="card">
+    <strong>联系我们：</strong><a href="mailto:1096227726@qq.com">1096227726@qq.com</a>　·　通常 1–2 个工作日内回复。写信时请附上设备型号、系统版本与问题截图。
+  </div>
+
+  <h2>常见问题</h2>
+
+  <h2>1. 锁屏小组件怎么添加？</h2>
+  <ul>
+    <li>长按锁屏 → 点「自定」→ 选锁屏 → 点时间下方的小组件区域 → 搜索「半秒」；</li>
+    <li>推荐添加矩形小组件，可在小组件配置里切换「今天 / 只看待办 / 只看取件码 / 只看当天课表」；</li>
+    <li>也提供圆形与单行样式，适合放在锁屏其它位置。</li>
+  </ul>
+
+  <h2>2. 桌面小组件不显示数据或不同步？</h2>
+  <p>长按主屏幕空白处 → 左上角「编辑 / +」→ 搜索「半秒」添加。App 与小组件通过 App Group 共享同一份本机数据；如果设置页顶部出现「当前安装方式没有 App Group 权限」提示，说明这个安装包不是正式签名安装，小组件读不到数据，用 TestFlight 或 App Store 版本即可恢复。</p>
+
+  <h2>3. 取件码怎么识别？</h2>
+  <p>取件页点添加 → 从相册一次最多选 5 张驿站截图，或直接粘贴截图；识别在本机用系统文字识别完成，不会上传。识别结果先进入确认页，可勾选、修改取件码 / 驿站 / 快递，重复的会标「已存在」，确认后才入库。</p>
+
+  <h2>4. 取件码多久算过期？</h2>
+  <p>按添加时间与保管时长估算，默认 72 小时，可在「设置」里改成 2 / 3 / 5 天；超过保管时长的取件码会折叠到「可能过期」，可展开查看。该估算不代表驿站实际规则。</p>
+
+  <h2>5. 取件快捷指令怎么用？</h2>
+  <ul>
+    <li>取件页点「导入到快捷指令」→ 在分享面板选「快捷指令」即可导入内置的「半秒取件码」；</li>
+    <li>可把短信或截图通过共享表单交给它，也可以在「快捷指令 → 自动化」里用「收到信息 / 通知」触发，自动添加取件码；</li>
+    <li>没有传入文本时会读取剪贴板兜底，识别不到取件码会静默跳过；App 内附 4 步图文引导。</li>
+  </ul>
+
+  <h2>6. 课表怎么录入和调整？</h2>
+  <p>课表页可逐天手动添加课程，也可「拍照识别课表」从纸质课表或教务截图识别，识别结果可先核对再导入。调课、停课、补课、换课、调休都直接记在周课表网格对应的课上，有调整记录的课程会显示小红点，调整日志入口在右上角加号旁。</p>
+
+  <h2>7. 数据存在哪里？会同步吗？</h2>
+  <p>全部数据只保存在本机的 App Group 容器里，不联网、不上传、没有账号，也不做多设备同步。可在「设置 → 数据」里导出备份到本机文件，或从备份恢复；删除 App 会一并删除数据。</p>
+
+  <h2>8. 收不到提醒？</h2>
+  <p>请到系统「设置 → 通知 → 半秒」确认已允许通知，并检查 App 内对应提醒开关是否打开。专注模式或静音可能会延后或静音通知；错过 24 小时内会补发一次。</p>
+
+  <h2>9. 数据与隐私</h2>
+  <p>半秒不联网、不收集任何数据、没有账号与广告、无第三方 SDK。详见<a href="privacy-policy.html">隐私政策</a>。</p>
+
+  <footer>半秒 HalfSecond · 本页可离线访问，不加载任何第三方资源。</footer>
+</main>
+</body>
+</html>
